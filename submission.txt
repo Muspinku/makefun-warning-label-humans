@@ -1,0 +1,5 @@
+submission: 01a237eb-e0aa-74ef-b731-b450e4a1e2c2
+name: Candid Equinox
+repo: https://github.com/Muspinku/makefun-warning-label-humans
+commit: 1242f4bd7621bfc5ff89b806a33f06cc43488c98
+claim code: AF-0F0DW-42DHH-X0TSS-7GMKE
